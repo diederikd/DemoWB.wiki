@@ -1,0 +1,2 @@
+The DemoWB is a MPS implementation of the Design & Engineering Methodology for Organizations. It is a Workbench for creating DEMO models.
+
